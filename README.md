@@ -63,10 +63,27 @@ DART 사업보고서에서 AI 단순 언급과 실제 활동 근거를 구분하
 
 `Python` `Pandas` `scikit-learn` `XGBoost` `PyTorch` `Transformers` `YOLO` `DINOv2` `SAM` `SQL`
 
+## Selected Awards
+
+- 2026 중앙대학교 제7회 경영경제대학 학술제 우수상
+- 2026 MAS9 산학협력프로젝트 최우수상
+- 2025 중앙대학교 데이터 분석 공모전 최우수상
+- 2025 제5회 DArt-B 학술제 최우수상
+- 2025 중앙대학교 × 서강대학교 해커톤 대상
+
+## Certifications
+
+**Data / IT**
+
+`SQLD` `MOS Master` `정보처리기능사`
+
+**Business / ERP**
+
+`전산회계 1급` `전산세무 2급` `ERP정보관리사 회계 1급` `ERP정보관리사 물류 2급`
+
 ## Background
 
 - Chung-Ang University, Applied Statistics
-- SQLD
 - Experience across tabular data, NLP, computer vision, statistical modeling, and operational dashboards
 
 ---
