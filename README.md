@@ -1,4 +1,4 @@
-# 전병욱 | Applied AI / Data Analytics / AI Solutions
+# 전병욱 | Applied AI / AX / Data Analytics
 
 응용통계를 기반으로 **데이터 품질과 타깃을 검증하고, AI/ML을 실제 의사결정과 운영 흐름에 연결하는 문제**를 다룹니다.
 
@@ -48,7 +48,7 @@ DART 사업보고서에서 AI 단순 언급과 실제 활동 근거를 구분하
 
 - **My focus:** OpenDART 수집/파싱, 라벨 기준 설계, KLUE-RoBERTa 분류, 성숙도 측정, 패널 회귀와 다중검정 보정
 - **Scale:** 1,337 firms, 10,416 firm-years, 49,655 representative paragraphs
-- **Result:** Activity classifier F1 **0.8387**, 약 1,240개 사양 검토, BH-FDR 적용
+- **Result:** Activity classifier F1 **0.8387**, 약 1,240개 고유 사양 검토, BH-FDR q<0.05 **0개**
 
 [View repository →](https://github.com/bangwook1/core-ax-financial-performance)
 
@@ -65,21 +65,22 @@ DART 사업보고서에서 AI 단순 언급과 실제 활동 근거를 구분하
 
 ## Selected Awards
 
-- 2026 중앙대학교 제7회 경영경제대학 학술제 우수상
-- 2026 MAS9 산학협력프로젝트 최우수상
-- 2025 중앙대학교 데이터 분석 공모전 최우수상
-- 2025 제5회 DArt-B 학술제 최우수상
-- 2025 중앙대학교 × 서강대학교 해커톤 대상
+- **2026** 중앙대학교 제7회 경영경제대학 학술제 우수상
+- **2026** MAS9 산학협력프로젝트 최우수상
+- **2025** 중앙대학교 데이터 분석 공모전 최우수상
+- **2025** 제5회 DArt-B 학술제 최우수상
+- **2025** 중앙대학교 × 서강대학교 해커톤 대상
 
-## Certifications
+## Credentials
 
-**Data / IT**
+**Data**  
+`SQLD`
 
-`SQLD` `MOS Master` `정보처리기능사`
-
-**Business / ERP**
-
+**Business Process / ERP**  
 `전산회계 1급` `전산세무 2급` `ERP정보관리사 회계 1급` `ERP정보관리사 물류 2급`
+
+**Additional IT**  
+`MOS Master` `정보처리기능사`
 
 ## Background
 
