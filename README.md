@@ -1,59 +1,63 @@
-# 전병욱 | Applied AI · Data · AX/FDE
+# 전병욱 | Applied AI / Data Analytics / AI Solutions
 
-응용통계 기반으로 **데이터를 정리하고, 문제를 다시 정의하고, AI/ML을 실제 의사결정과 운영 흐름에 연결하는 일**에 관심이 있습니다.
+응용통계를 기반으로 **데이터 품질과 타깃을 검증하고, AI/ML을 실제 의사결정과 운영 흐름에 연결하는 문제**를 다룹니다.
 
-높은 모델 점수 자체보다 **타깃 정의, 데이터 품질, 검증 구조, 오류 분석, 운영 적용 가능성**을 중요하게 봅니다.
+모델 성능 자체보다 **문제 정의, validation, error analysis, 데이터 정합성, 실제 적용 가능성**을 중요하게 봅니다.
 
-## Featured Projects
+`Problem Definition → Data Quality → Modeling → Validation → Operational Use`
 
-### 1. Screw Detective — Industrial Screw Detection
-라벨이 부족한 산업 이미지에서 학습 가능한 데이터를 직접 만든 CV 프로젝트입니다.
+## Selected Projects
 
-- 8개 클래스, bounding box 없는 조건에서 synthetic-data / pseudo-label pipeline 설계
-- SAM 전처리, DINOv2 embedding·clustering, Copy-Paste synthetic data, auto bounding box, YOLO 실험
-- Team final RF-DETR Public LB NCS: **0.7890**
+### 1. Complaint Detection & Operations Dashboard
+**NLP / Human-in-the-loop / Operations**
 
-[Repository →](https://github.com/bangwook1/screw-detective)
+대학 익명 커뮤니티의 부정 표현에서 실제 행정 대응이 필요한 민원을 구분하고 운영 흐름으로 연결했습니다.
 
-### 2. MAS9 — Churn & Retention Audit
-실제 기업 데이터에서 높은 점수를 그대로 믿지 않고 **문제 정의와 검증 구조를 다시 설계한** 산학 프로젝트입니다.
+- **My focus:** 문제 정의, Zero-shot 후보 추출, Active Learning, KoELECTRA 평가, 운영 대시보드 및 Human-in-the-loop 프로세스
+- **Scale:** 최종 분석 118,496건, Human Review 485건
+- **Result:** 발표자료 기준 F1 **0.642**, 7개 민원 범주와 담당 부서/긴급도 기반 운영 구조 설계
 
-- 27개 원천 테이블, 23,145명 회원 데이터 통합
-- 폐업 도장 영향을 분리해 legacy churn rate **28.3% → 23.2%**
-- Random split AUC 약 0.99를 이상 신호로 보고 leakage 탐지 및 Club Group Split 제안
-- 최종 target audit에서 `status`와 `label_id` 불일치 확인
+[View repository →](https://github.com/bangwook1/complaint-detection-dashboard)
 
-[Repository →](https://github.com/bangwook1/mas9-churn-retention)
+### 2. Screw Detective
+**Computer Vision / Synthetic Data / Pseudo-labeling**
 
-### 3. Complaint Detection & Operations Dashboard
-대학 익명 커뮤니티의 부정 표현에서 **실제 행정 대응이 필요한 민원**을 구분하고 운영 흐름으로 연결한 NLP 프로젝트입니다.
+Bounding box가 없는 산업 이미지에서 8종 나사를 탐지하기 위해 학습 신호 자체를 설계했습니다.
 
-- 최종 분석 118,496건
-- 485건 Human Review 기반 라벨 기준 점검
-- Zero-shot → KoELECTRA → Active Learning
-- 7개 민원 범주, 담당 부서, 긴급도 기반 운영 대시보드 설계
-- Final presentation F1: **0.642**
+- **My focus:** SAM 전처리, DINOv2 embedding/clustering, Copy-Paste synthetic pipeline, auto bounding box, YOLO 실험과 오류 분석
+- **Challenge:** label scarcity, class imbalance, synthetic-to-field domain shift
+- **Result:** Team final RF-DETR Public LB NCS **0.7890**
 
-[Repository →](https://github.com/bangwook1/complaint-detection-dashboard)
+[View repository →](https://github.com/bangwook1/screw-detective)
 
-### 4. CORE AX — Corporate AI Activity & Financial Performance
-기업의 AI '언급'과 실제 활동 근거를 구분하고 재무성과와 연결한 연구형 프로젝트입니다.
+### 3. MAS9 Churn & Retention Audit
+**Tabular ML / Target Definition / Leakage Detection**
 
-- 1,337 firms / 10,416 firm-years
-- 49,655 representative candidate paragraphs
-- Activity classifier F1: **0.8387**
-- Substance: 1,892 firm-years
-- Panel regression + BH-FDR multiple-testing correction
-- 결과는 **observational association, not causal effect**로 해석
+실제 기업 데이터에서 높은 예측 점수를 그대로 믿지 않고, 무엇을 이탈로 볼 것인지와 검증 구조부터 다시 점검했습니다.
 
-[Repository →](https://github.com/bangwook1/core-ax-financial-performance)
+- **My focus:** 데이터 품질 점검, target 재정의, leakage 탐지, Club Group Split 제안, 모델 검증
+- **Scale:** 27개 원천 테이블, 회원 23,145명
+- **Finding:** legacy churn rate **28.3% → 23.2%**, random-split AUC 약 0.99의 leakage 가능성 확인
 
-## What I Focus On
+[View repository →](https://github.com/bangwook1/mas9-churn-retention)
 
-- **Applied AI / AX / FDE**: 기술을 실제 업무 문제와 운영 흐름에 연결
-- **Data Analysis**: 문제 정의 → 데이터 정합성 → 분석 → 검증 → 의사결정
-- **Machine Learning**: 성능 수치보다 target, leakage, split, error analysis를 중시
-- **NLP / CV**: 비정형 데이터에서 라벨 부족, 분류 기준, 운영 적용 문제 해결
+### 4. CORE AX
+**NLP / Large-scale Data / Statistical Validation**
+
+DART 사업보고서에서 AI 단순 언급과 실제 활동 근거를 구분하고 기업-연도 재무패널과 연결했습니다.
+
+- **My focus:** OpenDART 수집/파싱, 라벨 기준 설계, KLUE-RoBERTa 분류, 성숙도 측정, 패널 회귀와 다중검정 보정
+- **Scale:** 1,337 firms, 10,416 firm-years, 49,655 representative paragraphs
+- **Result:** Activity classifier F1 **0.8387**, 약 1,240개 사양 검토, BH-FDR 적용
+
+[View repository →](https://github.com/bangwook1/core-ax-financial-performance)
+
+## How I Work
+
+- **Problem first:** 모델 선택보다 타깃과 업무 목적을 먼저 정의합니다.
+- **Trust the evidence:** 높은 점수도 split, leakage, label quality를 확인한 뒤 해석합니다.
+- **Connect to operations:** 분석이나 모델 결과가 실제 판단과 업무 흐름에서 어떻게 쓰일지까지 설계합니다.
+- **State limitations:** 팀 기여와 개인 기여, 공개 가능한 근거와 한계를 구분합니다.
 
 ## Tech
 
@@ -63,8 +67,8 @@
 
 - Chung-Ang University, Applied Statistics
 - SQLD
-- Data / AI / ML projects across tabular, text, image, and business operations
+- Experience across tabular data, NLP, computer vision, statistical modeling, and operational dashboards
 
 ---
 
-각 저장소는 채용 포트폴리오용 공개본입니다. 기업·회원·커뮤니티 원문 등 민감 데이터와 공동 소유권이 불명확한 코드는 제외했습니다.
+각 저장소는 채용 포트폴리오용 공개본입니다. 기업/회원/커뮤니티 원문 등 민감 데이터와 공동 소유권이 불명확한 코드는 제외했습니다.
